@@ -31,7 +31,8 @@
 
 مقدار اندازه‌گیری‌شدهٔ baseline تصادفی (0.150 و 0.242) با مقدار تحلیلی (0.143 و 0.230) سازگار است.
 
-شکل: `results/figures/01_methods_comparison.png`
+شکل:
+![Methods Comparison](results/figures/01_methods_comparison.png)
 
 ### تکرار با ۲۰ seed (macro، میانگین ± انحراف معیار)
 
