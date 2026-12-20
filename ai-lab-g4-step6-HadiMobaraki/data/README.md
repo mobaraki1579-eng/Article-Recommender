@@ -1,2 +1,2 @@
-فایل `corpus.json` (۱۲۰۰۸ مقاله) را اینجا بگذارید: `data/corpus.json`.
-(حجم فایل زیاد است و در ریپو commit نشده؛ `experiments.py` آن را از همین مسیر می‌خواند.)
+لینک فایل `corpus.json` :
+https://drive.google.com/file/d/1edDT9Zsth8DlJ8ZEisD2w8rnRwXBFlIl/view?usp=drivesdk
