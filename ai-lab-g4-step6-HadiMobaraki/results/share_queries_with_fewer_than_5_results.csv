@@ -1,0 +1,4 @@
+﻿method,share
+BM25,0.0001
+TF-IDF (1+2 gram),0.0001
+random,0.0
